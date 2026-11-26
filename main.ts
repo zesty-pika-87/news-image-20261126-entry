@@ -408,7 +408,7 @@ function illH1(img: Img, x: number, y: number, w: number, h: number) {
   img.circle(x + w * 0.42, y + 52, 5, RED);
   img.line(x + w * 0.42 - 26, y + 72, x + w * 0.42 - 10, y + 80, 2, [245, 240, 230]);
   img.line(x + w * 0.42 + 26, y + 72, x + w * 0.42 + 10, y + 80, 2, [245, 240, 230]);
-  plate(img, x + 8, y + 30, 88, 26, RED, [255, 255, 255], '50 mph', 1.7);
+  plate(img, x + 8, y + 30, 88, 28, RED, [255, 255, 255], '50 mph', 1.7);
   img.circle(x + w - 28, y + h - 30, 18, [212, 175, 55]);
   drawTextC(img, '100', x + w - 28, y + h - 25, 1.4, INK, 1.4);
   img.rect(x, y + h - 18, w, 18, RED);
@@ -426,7 +426,7 @@ function illH2(img: Img, x: number, y: number, w: number, h: number) {
   img.circle(x + 150, y + 26, 9, [170, 170, 170]);
   img.fillPoly([[x + 200, y + h - 20], [x + 212, y + h - 44], [x + 224, y + h - 20]], [230, 120, 40]);
   img.fillPoly([[x + 232, y + h - 20], [x + 240, y + h - 38], [x + 248, y + h - 20]], [240, 160, 60]);
-  plate(img, x + w - 150, y + 8, 142, 30, [245, 240, 230], INK, '550k bpd', 2.0);
+  plate(img, x + w - 150, y + 8, 142, 32, [245, 240, 230], INK, '550k bpd', 2.0);
   img.grain(x, y, w, h, 202, 90, [255, 220, 180]);
 }
 function illH3(img: Img, x: number, y: number, w: number, h: number) {
